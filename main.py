@@ -13,7 +13,8 @@ Glaze: melt 60g butter until amber and nutty, 3-4 min; whisk with 200g icing sug
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+    entry_path = os.path.join(out_dir, "entry.txt")
+    with open(entry_path, "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
 
 
